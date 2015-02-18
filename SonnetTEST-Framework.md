@@ -7,5 +7,5 @@ Project workspace will be considered as _**default path**_.
 It will be used in the driver scripts.   Driver script should _extend_ _**"SonnetTestNGBase"**_ to take advantage of TestNG features.  User is allowed to override methods in _SonnetTestNGBase_.  Pl discuss with testing competency team before implementing the same.
 
 ### Design test scripts / page objects
-The class should _extend_ _**SonnetElementBase**_ to find all functions / methods required to write scripts.
+The class should _extend_ _**SonnetElement**_ to find all functions / methods required to write scripts.
 
